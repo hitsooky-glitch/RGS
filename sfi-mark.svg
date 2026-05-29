@@ -1,0 +1,7 @@
+<svg width="180" height="180" viewBox="0 0 180 180" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="180" height="180" rx="18" fill="#101828"/>
+  <path d="M34 48H146" stroke="#1FA187" stroke-width="10" stroke-linecap="round"/>
+  <path d="M34 90H118" stroke="#F05A3C" stroke-width="10" stroke-linecap="round"/>
+  <path d="M34 132H92" stroke="#F8D266" stroke-width="10" stroke-linecap="round"/>
+  <text x="90" y="108" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="54" font-weight="700" fill="#FFFFFF">SFI</text>
+</svg>

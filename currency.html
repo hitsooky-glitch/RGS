@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ЭсЭфАй - курс валют</title>
+  <link rel="stylesheet" href="css/styles.css" />
+    <link rel="icon" href="/assets/sfi-mark.svg">
+</head>
+
+<body id="top">
+  <aside class="fixed-nav" aria-label="Основная навигация">
+    <img class="nav-brand" src="assets/sfi-mark.svg" alt="Логотип SFI" />
+    <nav class="nav-links">
+      <a class="nav-link" data-nav href="index.html"><span class="nav-key">01</span><span class="nav-label">О
+          компании</span></a>
+      <a class="nav-link" data-nav href="news.html"><span class="nav-key">02</span><span
+          class="nav-label">Новости</span></a>
+      <a class="nav-link" data-nav href="currency.html"><span class="nav-key">03</span><span
+          class="nav-label">Курс</span></a>
+      <a class="nav-link" data-nav href="contacts.html"><span class="nav-key">04</span><span
+          class="nav-label">Контакты</span></a>
+      <a class="nav-link" data-nav href="video.html"><span class="nav-key">05</span><span
+          class="nav-label">Видео</span></a>
+    </nav>
+  </aside>
+
+  <main class="page">
+    <section>
+      <h1 class="display">Курс узбекского сума</h1>
+      <p class="lead">
+        Калькулятор переводит рубли в UZS и обратно. Ниже построена интерактивная столбчатая диаграмма курса
+        за последние 30 доступных дней.
+      </p>
+    </section>
+
+    <section class="section currency-grid">
+      <article class="panel">
+        <div class="mode-switch" role="group" aria-label="Направление перевода">
+          <button class="mode-btn active" type="button" data-mode="rub-to-uzs" aria-pressed="true">RUB → UZS</button>
+          <button class="mode-btn" type="button" data-mode="uzs-to-rub" aria-pressed="false">UZS → RUB</button>
+        </div>
+        <div class="form-grid">
+          <div class="field">
+            <label for="rub-amount">Сумма в рублях</label>
+            <input id="rub-amount" inputmode="decimal" value="1000" />
+          </div>
+          <div class="field">
+            <label for="uzs-amount">Сумма в сумах</label>
+            <input id="uzs-amount" inputmode="decimal" value="0" />
+          </div>
+        </div>
+        <div class="rate-banner">
+          <strong id="rate-value">Загрузка курса...</strong>
+          <div>Дата курса: <span id="rate-date">-</span></div>
+          <p class="small-note" id="rate-status">Подключение к открытому источнику курса.</p>
+          <a id="api-source" class="inline-link" href="https://www.cbr-xml-daily.ru/" target="_blank"
+            rel="noreferrer">Источник используемых данных</a>
+        </div>
+      </article>
+
+      <article class="chart-shell">
+        <div class="chart-head">
+          <div>
+            <h2 class="title">Динамика курса</h2>
+            <p class="chart-note">Щелкните по любому столбцу, чтобы выделить его и увидеть дату с курсом.</p>
+          </div>
+          <div class="selection-box" aria-live="polite">
+            <strong id="selection-date">-</strong>
+            <span id="selection-rate">-</span>
+          </div>
+        </div>
+        <div class="chart-wrap">
+          <canvas id="rate-chart" aria-label="Столбчатая диаграмма курса узбекского сума"></canvas>
+        </div>
+      </article>
+    </section>
+  </main>
+
+  <a class="back-top" href="#top" aria-label="Наверх">↑</a>
+  <script src="js/common.js"></script>
+  <script src="js/currency.js"></script>
+</body>
+
+</html>
